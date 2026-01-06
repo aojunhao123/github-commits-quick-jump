@@ -24,7 +24,7 @@ Install a userscript manager (choose one):
 
 **Option 1: Install from Greasy Fork (Recommended)**
 
-[![Install from Greasy Fork](https://img.shields.io/badge/Install-Greasy%20Fork-red)](https://greasyfork.org/scripts/xxx)
+[![Install from Greasy Fork](https://img.shields.io/badge/Install-Greasy%20Fork-red)](https://greasyfork.org/scripts/561623-github-commits-quick-jump)
 
 **Option 2: Install from GitHub**
 
