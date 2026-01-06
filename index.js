@@ -6,6 +6,7 @@
 // @author       aojunhao123
 // @match        https://github.com/*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=github.com
+// @homepageURL  https://github.com/aojunhao123/github-commits-quick-jump
 // @grant        none
 // @license      MIT
 // ==/UserScript==
