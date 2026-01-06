@@ -10,6 +10,8 @@
 // @homepageURL  https://github.com/aojunhao123/github-commits-quick-jump
 // @supportURL   https://github.com/aojunhao123/github-commits-quick-jump/issues
 // @grant        none
+// @copyright    2026, aojunhao123(https://aojunhao.com)
+// @updateURL    https://raw.githubusercontent.com/aojunhao123/github-commits-quick-jump/main/index.js
 // ==/UserScript==
 
 (function() {
