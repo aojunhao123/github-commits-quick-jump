@@ -1,14 +1,15 @@
 // ==UserScript==
 // @name         GitHub Commits Quick Jump
-// @namespace    http://tampermonkey.net/
-// @version      1.0
+// @namespace    https://github.com/aojunhao123
+// @version      1.0.0
 // @description  Add "Jump to Start" and "Jump to End" buttons on GitHub commits page
 // @author       aojunhao123
+// @license      MIT
 // @match        https://github.com/*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=github.com
 // @homepageURL  https://github.com/aojunhao123/github-commits-quick-jump
+// @supportURL   https://github.com/aojunhao123/github-commits-quick-jump/issues
 // @grant        none
-// @license      MIT
 // ==/UserScript==
 
 (function() {
