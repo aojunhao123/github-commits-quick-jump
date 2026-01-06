@@ -24,7 +24,7 @@
 
 **方式一：从 Greasy Fork 安装（推荐）**
 
-[![Install from Greasy Fork](https://img.shields.io/badge/Install-Greasy%20Fork-red)](https://greasyfork.org/scripts/xxx)
+[![Install from Greasy Fork](https://img.shields.io/badge/Install-Greasy%20Fork-red)](https://greasyfork.org/scripts/561623-github-commits-quick-jump)
 
 **方式二：从 GitHub 直接安装**
 
